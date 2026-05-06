@@ -1,0 +1,7 @@
+Place the following executables in this folder:
+
+  yt-dlp.exe    — https://github.com/yt-dlp/yt-dlp/releases/latest
+  ffmpeg.exe    — https://www.gyan.dev/ffmpeg/builds/
+  ffprobe.exe   — (included in the same ffmpeg download)
+
+See README.md for detailed instructions.

@@ -1,0 +1,12 @@
+{
+  "download_folder": "C:\\Users\\RadiumPCs\\Downloads\\ytdl-app",
+  "output_format": "mp4",
+  "quality": "best",
+  "filename_template": "%(title)s.%(ext)s",
+  "window_geometry": [
+    0,
+    23,
+    2560,
+    1417
+  ]
+}
